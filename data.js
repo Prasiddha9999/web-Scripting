@@ -32,6 +32,10 @@ puppeteer.use(StealthPlugin());
         return obj;
       });
     });
+<<<<<<< HEAD
+=======
+    
+>>>>>>> 1c9603f (Add data.js file to check using pupeteer only)
     // Print result as JSON
     if (result.length > 0) {
       console.log(JSON.stringify(result, null, 2));
